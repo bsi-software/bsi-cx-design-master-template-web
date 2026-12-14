@@ -7,8 +7,8 @@ const project = "master-template";
 const version = Version.CX_26_2;
 
 const templatesToGenerate = [
-  { designType: "landingpage" },
-  { designType: "landingpage", langSuffix: '-en' },
+  // { designType: "landingpage" },
+  // { designType: "landingpage", langSuffix: '-en' },
   { designType: "website" },
 ]
 
@@ -23,6 +23,10 @@ const filesToCopy = [
   {
     from: '../shared/template-elements/**/*.json',
     to: 'context/[name][ext]'
+  },
+  {
+    from: require.resolve('@bsi-cx/local-element-preview/preview'),
+    to: 'preview/cx-element-preview.js'
   }
 ]
 

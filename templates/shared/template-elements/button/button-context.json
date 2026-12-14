@@ -1,0 +1,11 @@
+{
+    "button-udcg7a": {
+        "url": "[b4]",
+        "text": "B4",
+        "description": "Yolo, this is a button",
+        "openInNewWindow": true
+    },
+    "background-option-05e24c": {
+        "value": "btn-bg-primary"
+    }
+}

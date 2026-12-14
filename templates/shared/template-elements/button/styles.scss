@@ -1,0 +1,9 @@
+.button-t97jpn {
+    &.btn-bg-primary a{
+        background-color: bsiProperty("primaryColor", #b04) !important;
+        color: white;
+    }
+    &.btn-bg-secondary a{
+        background-color: bsiProperty("secondaryColor", #b04) !important;
+    }
+}

@@ -18,6 +18,7 @@
     "@bsi-cx/design-standard-library-web": "file:./bsi-cx-design-standard-library-web-1.6.1-prerelease.tgz"
   },
   "devDependencies": {
-    "@bsi-cx/design-build": "^1.14.3"
+    "@bsi-cx/design-build": "^1.14.3",
+    "@bsi-cx/local-element-preview": "file:bsi-cx-local-element-preview-1.0.0.tgz"
   }
 }

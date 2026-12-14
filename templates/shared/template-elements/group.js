@@ -5,4 +5,6 @@ module.exports = cx.contentElementGroup
     .withLabel('Template Elements')
     .withMinVersion(Version.CX_26_1)
     .withRawContentElements(
-        require('./script'))
+        require('./script'),
+        require('./button')
+    )
